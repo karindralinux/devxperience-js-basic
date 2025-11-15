@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Tugas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-green-50 to-teal-100 min-h-screen flex items-center justify-center p-4">
+  <div class="bg-white rounded-lg shadow-xl p-8 max-w-2xl w-full">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Daftar Tugas</h1>
+    
+    <div class="flex gap-2 mb-6">
+      <input 
+        type="text" 
+        id="todoInput" 
+        class="flex-1 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none transition"
+        placeholder="Masukkan tugas baru..."
+      >
+      <button 
+        id="addBtn"
+        class="bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-8 rounded-lg transition duration-200 transform hover:scale-105"
+      >
+        Tambah
+      </button>
+    </div>
+
+    <div class="flex gap-2 mb-4">
+      <button 
+        id="filterAll"
+        class="flex-1 py-2 px-4 bg-blue-600 text-white rounded-lg font-semibold transition hover:bg-blue-700"
+      >
+        Semua
+      </button>
+      <button 
+        id="filterActive"
+        class="flex-1 py-2 px-4 bg-gray-200 text-gray-700 rounded-lg font-semibold transition hover:bg-gray-300"
+      >
+        Aktif
+      </button>
+      <button 
+        id="filterCompleted"
+        class="flex-1 py-2 px-4 bg-gray-200 text-gray-700 rounded-lg font-semibold transition hover:bg-gray-300"
+      >
+        Selesai
+      </button>
+    </div>
+
+    <div id="stats" class="mb-4 text-sm text-gray-600 flex justify-between">
+      <span id="totalTasks">Total: 0</span>
+      <span id="activeTasks">Aktif: 0</span>
+      <span id="completedTasks">Selesai: 0</span>
+    </div>
+
+    <ul id="todoList" class="space-y-2 mb-4">
+      <!-- Item tugas akan ditambahkan di sini -->
+    </ul>
+
+    <div class="text-center text-gray-500 text-sm mt-4" id="emptyMessage">
+      Belum ada tugas. Tambahkan di atas!
+    </div>
+
+    <button 
+      id="clearCompletedBtn"
+      class="w-full mt-4 bg-red-600 hover:bg-red-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-200 hidden"
+    >
+      Hapus yang Selesai
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

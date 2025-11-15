@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch Timer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-purple-50 to-pink-100 min-h-screen flex items-center justify-center p-4">
+  <div class="bg-white rounded-lg shadow-xl p-8 max-w-md w-full">
+    <h1 class="text-3xl font-bold text-gray-800 mb-6 text-center">Stopwatch Timer</h1>
+    
+    <div class="bg-gradient-to-r from-purple-500 to-pink-500 rounded-lg p-8 mb-6 shadow-inner">
+      <div id="display" class="text-6xl font-mono font-bold text-white text-center">
+        00:00:00
+      </div>
+      <div id="milliseconds" class="text-2xl font-mono text-white text-center mt-2 opacity-75">
+        000
+      </div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-4">
+      <button 
+        id="startBtn"
+        class="bg-green-600 hover:bg-green-700 text-white font-semibold py-4 px-6 rounded-lg transition duration-200 transform hover:scale-105"
+      >
+        Mulai
+      </button>
+
+      <button 
+        id="stopBtn"
+        class="bg-red-600 hover:bg-red-700 text-white font-semibold py-4 px-6 rounded-lg transition duration-200 transform hover:scale-105"
+        disabled
+      >
+        Berhenti
+      </button>
+
+      <button 
+        id="resetBtn"
+        class="bg-gray-600 hover:bg-gray-700 text-white font-semibold py-4 px-6 rounded-lg transition duration-200 transform hover:scale-105"
+      >
+        Reset
+      </button>
+    </div>
+
+    <div id="laps" class="mt-6 space-y-2 max-h-48 overflow-y-auto">
+      <!-- Waktu lap akan ditambahkan di sini -->
+    </div>
+
+    <button 
+      id="lapBtn"
+      class="w-full mt-4 bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition duration-200"
+      disabled
+    >
+      Lap
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
